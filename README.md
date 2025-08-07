@@ -3,11 +3,11 @@
 A minimal, clean, and fast Chrome extension built with React and Tailwind CSS to save and manage your favorite links — all in one place, right in your new tab or popup.
 Designed for users who want quick access to important URLs without the clutter.
 
-<img width="1920" height="1019" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/6f319940-1290-4162-abfb-de6c1dc862e3" />
+<img width="1920" height="1019" alt="Screenshot (7)" src="https://github.com/user-attachments/assets/5c523faf-6fa1-4cf5-9e4a-4f4c8c2a9100" />
 
-<img width="1920" height="1023" alt="Screenshot (5)" src="https://github.com/user-attachments/assets/55273b11-a92a-4fd8-a536-8891fb70ceaf" />
+<img width="1920" height="1016" alt="Screenshot (9)" src="https://github.com/user-attachments/assets/b5fa9340-7466-4362-a372-8c90afea6fbe" />
 
-<img width="1920" height="1023" alt="Screenshot (6)" src="https://github.com/user-attachments/assets/a668319f-8e68-4bf8-b8a7-4ad2de3abc57" />
+<img width="1920" height="1012" alt="Screenshot (10)" src="https://github.com/user-attachments/assets/72eb074c-056c-47b3-94a8-f8ea2fad8fc0" />
 
 ---
 
