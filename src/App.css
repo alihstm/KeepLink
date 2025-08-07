@@ -1,11 +1,13 @@
 :root {
   --light-green: #f0fdf4;
   --mint-green: #22c55e;
-  --mint-green-darker: #16a34a;
+  --dark-mint-green: #16a34a;
   --azure-green: #10b981;
   --dark-green: #14532d;
   --very-dark-green: #052e16;
   --red: #ff0000;
+  --gray-600: #4a5565;
+  --gray-400: #99a1af;
 }
 
 .text-dark-green {
@@ -20,6 +22,12 @@
 .text-mint-green {
   color: var(--mint-green);
 }
+.text-gray {
+  color: var(--gray-400);
+}
+.text-dark-gray {
+  color: var(--gray-600);
+}
 
 .bg-light-green {
   background-color: var(--light-green);
@@ -33,4 +41,29 @@
 
 .caret-azure-green {
   caret-color: var(--azure-green);
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fadeIn {
+  animation: fadeIn 0.5s ease-in-out;
+}
+.float {
+  animation: float 3s ease-in-out infinite;
 }

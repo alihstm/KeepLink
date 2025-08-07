@@ -4,6 +4,9 @@ import { useState, useEffect } from "react";
 import "../App.css";
 import { FaSun, FaMoon } from "react-icons/fa";
 import { FaCheck } from "react-icons/fa";
+import { FaLink } from "react-icons/fa";
+import { FaCopy } from "react-icons/fa";
+import { FaTrash } from "react-icons/fa";
 
 type Link = {
   id: string;
@@ -99,7 +102,7 @@ export default function KeepLink(): JSX.Element {
   return (
     <main
       className={`flex flex-col items-center w-full max-w-[25rem] h-[35rem] mx-auto p-6 shadow-2xl ${
-        isDark ? "bg-dark-green" : "bg-light-green"
+        isDark ? "bg-[#1e1e1e]" : "bg-light-green"
       }`}
     >
       <div className="flex flex-row items-center justify-between w-full mb-6">
@@ -179,41 +182,65 @@ export default function KeepLink(): JSX.Element {
           ثبت
         </button>
       </div>
-      <ul className="w-full mt-6 space-y-3 overflow-y-auto max-h-64 pr-1">
-        {links.map((link) => (
-          <li
-            key={link.id}
-            className={`flex justify-between items-center px-4 py-2 rounded-md ${
-              isDark ? "bg-[#1a1c1c] text-white" : "bg-[#e0f2e9] text-black"
+      {links.length === 0 ? (
+        <div className="flex flex-col items-center justify-center w-full max-h-64 mt-12 space-y-4 opacity-60 float">
+          <FaLink
+            className={`w-10 h-10 ${isDark ? "text-white" : "text-black"}`}
+          />
+          <p
+            className={`text-lg font-semibold ${
+              isDark ? "text-white" : "text-black"
             }`}
           >
-            <a
-              href={link.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline"
+            هنوز هیچ لینکی اضافه نکردی!
+          </p>
+          <p className={`text-sm ${isDark ? "text-gray" : "text-dark-gray"}`}>
+            اولین لینک رو اضافه کن تا اینجا نمایش داده بشه ✨
+          </p>
+        </div>
+      ) : (
+        <ul className="w-full mt-6 space-y-3 overflow-y-auto max-h-64 pr-1">
+          {links.map((link) => (
+            <li
+              key={link.id}
+              className={`flex justify-between items-center px-4 py-2 rounded-md fadeIn ${
+                isDark ? "bg-[#1a1c1c] text-white" : "bg-[#e0f2e9] text-black"
+              }`}
             >
-              {link.title}
-            </a>
-
-            <div className="flex flex-row gap-5">
-              <button
-                className={`text-sm font-semibold rounded-md transform duration-150 hover:cursor-pointer hover:underline active:scale-95 text-mint-green`}
-                onClick={() => handleCopy(link.id, link.url)}
+              <a
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline"
               >
-                {copiedId === link.id ? <FaCheck className="w-5 h-5" /> : "کپی"}
-              </button>
+                {link.title}
+              </a>
 
-              <button
-                className={`text-sm font-semibold rounded-md transform duration-150 hover:cursor-pointer hover:underline active:scale-95 text-red`}
-                onClick={() => handleDelete(link.id)}
-              >
-                حذف
-              </button>
-            </div>
-          </li>
-        ))}
-      </ul>
+              <div className="flex flex-row gap-5">
+                <button
+                  className={`transform duration-150 hover:cursor-pointer active:scale-95 text-mint-green`}
+                  onClick={() => handleCopy(link.id, link.url)}
+                  title="کپی"
+                >
+                  {copiedId === link.id ? (
+                    <FaCheck className="w-4 h-4" />
+                  ) : (
+                    <FaCopy className="w-4 h-4" />
+                  )}
+                </button>
+
+                <button
+                  className={`transform duration-150 hover:cursor-pointer active:scale-95 text-red`}
+                  onClick={() => handleDelete(link.id)}
+                  title="حذف"
+                >
+                  <FaTrash className="w-4 h-4" />
+                </button>
+              </div>
+            </li>
+          ))}
+        </ul>
+      )}
     </main>
   );
 }
