@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Keep Link",
+  "version": "1.0.0",
+  "description": "ذخیره و مدیریت لینک‌ها به‌صورت سریع",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "KeepLink",
+    "default_icon": {
+      "128": "icon.png"
+    }
+  },
+  "permissions": ["storage"]
+}

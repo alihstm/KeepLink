@@ -1,0 +1,36 @@
+:root {
+  --light-green: #f0fdf4;
+  --mint-green: #22c55e;
+  --mint-green-darker: #16a34a;
+  --azure-green: #10b981;
+  --dark-green: #14532d;
+  --very-dark-green: #052e16;
+  --red: #ff0000;
+}
+
+.text-dark-green {
+  color: var(--dark-green);
+}
+.text-very-dark-green {
+  color: var(--very-dark-green);
+}
+.text-red {
+  color: var(--red);
+}
+.text-mint-green {
+  color: var(--mint-green);
+}
+
+.bg-light-green {
+  background-color: var(--light-green);
+}
+.bg-azure-green {
+  background-color: var(--azure-green);
+}
+.bg-dark-green {
+  background-color: var(--very-dark-green);
+}
+
+.caret-azure-green {
+  caret-color: var(--azure-green);
+}
