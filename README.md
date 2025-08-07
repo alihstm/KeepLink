@@ -1,69 +1,49 @@
-# React + TypeScript + Vite
+# 🔗 KeepLink - Chrome Extension
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A minimal, clean, and fast Chrome extension built with React and Tailwind CSS to save and manage your favorite links — all in one place, right in your new tab or popup.
+Designed for users who want quick access to important URLs without the clutter.
 
-Currently, two official plugins are available:
+<img width="1920" height="1019" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/6f319940-1290-4162-abfb-de6c1dc862e3" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<img width="1920" height="1023" alt="Screenshot (5)" src="https://github.com/user-attachments/assets/55273b11-a92a-4fd8-a536-8891fb70ceaf" />
 
-## Expanding the ESLint configuration
+<img width="1920" height="1023" alt="Screenshot (6)" src="https://github.com/user-attachments/assets/a668319f-8e68-4bf8-b8a7-4ad2de3abc57" />
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ✨ Features
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+- 🔗 Save and manage useful links with custom titles
+- 🧼 Clean, modern interface with smooth animations
+- 🌗 Light/Dark mode support
+- 📋 Copy links with one click
+- 💾 Stored in localStorage — no account needed
+- ⚡ Built with Vite, React, TypeScript and Tailwind CSS
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+1. Clone this repository:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+   ```bash
+   git clone https://github.com/alihstm/KeepLink-Chrome-Extension.git
+   ```
+2. Install dependencies:
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+   ```bash
+   cd KeepLink
+   npm install
+   ```
+3. Build the project:
+
+   ```bash
+   npm run build
+   ```
+4. To run the extension locally while developing:
+
+   ```bash
+   npm run dev
+   ```
+
+🧠 Credits
+
+``` Made with ❤️ by Ali Shabani ```
